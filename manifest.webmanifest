@@ -1,13 +1,13 @@
 {
   "id": "./",
-  "name": "Meu Ponto — Banco de horas",
+  "name": "Meu Ponto | Torres Studio 3D",
   "short_name": "Meu Ponto",
   "lang": "pt-BR",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f0f4f8",
-  "theme_color": "#102c44",
+  "background_color": "#edf1f6",
+  "theme_color": "#101c30",
   "icons": [
     {
       "src": "icon-192.png",
